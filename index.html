@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" href="data:," />
+    <title>Terranovia — M1 Exploration Prototype</title>
+  </head>
+  <body>
+    <div id="app">
+      <div id="game-stage">
+        <div id="phaser-root"></div>
+        <div id="hud-root" aria-live="polite">
+          <div id="hud-top">
+            <div id="zone-banner">
+              <span id="zone-name">Loading...</span>
+              <span id="zone-tag">PROVISIONAL PROTOTYPE (M1)</span>
+            </div>
+            <div id="controls-hint">
+              WASD / Arrows: Move · E / Space: Interact · F3: Debug · Esc: Close
+            </div>
+          </div>
+
+          <div id="interact-hint" class="hidden"></div>
+
+          <div id="debug-panel" class="hidden" role="region" aria-label="Debug Telemetry">
+            <div class="debug-title">DEBUG TELEMETRY (F3)</div>
+            <pre id="debug-text"></pre>
+          </div>
+
+          <div id="dialogue-panel" class="hidden" role="dialog" aria-modal="false">
+            <div id="dialogue-header">
+              <span id="dialogue-speaker"></span>
+              <span id="dialogue-cite"></span>
+            </div>
+            <p id="dialogue-body"></p>
+            <div id="dialogue-footer">
+              <span id="dialogue-page"></span>
+              <span id="dialogue-action">[E / Space] Continue · [Esc] Close</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
