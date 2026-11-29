@@ -1,0 +1,6 @@
+# First Codex task
+Read AGENTS.md and all docs. Inspect source manifest and source index, but do not ingest or transform all lore. Build M0 and M1 only: a working browser-based pure 2D overhead action RPG exploration prototype.
+
+Initialize Phaser + TypeScript + Vite with strict settings. Create a small clearly provisional tilemap inspired by Eternal Font Courts, a controllable placeholder character, normalized eight-direction keyboard movement, camera follow, collision, depth ordering, basic idle/walk animation, interaction prompt and transition to one adjacent test map. Use original simple placeholder graphics, not commercial assets or the unsliced Celestia concept. Add a minimal HUD and debug position display if useful. Keep world simulation state independent of presentation. No combat, full character database, AI integration, studio or full campus yet.
+
+Add npm scripts for dev, build, typecheck and tests; automated tests for movement and map transition state; README run instructions. Ensure original lore is untouched and excluded from production output. Run tests and build; perform browser smoke test if available, reporting if unavailable. Commit only coherent changes. Report files changed, actual test output, limitations, assumptions and next milestone proposal. Do not proceed to M2 until director approval.
